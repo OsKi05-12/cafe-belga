@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Café Belga Sweet Shop & Coffee Bar</title>
+    <link rel="stylesheet" href="cafebelga.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="logo">Café Belga</div>
+
+      <nav id="navMenu" class="nav-menu">
+        <a href="#hero">Forside</a>
+        <a href="#shop">Produkter</a>
+        <a href="#cart">Kurv</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-text">
+          <h1>Café Belga</h1>
+          <p>Sweet Shop & Coffee Bar</p>
+          <p>
+            Velkommen til Café Belga en moderne sweet shop, hvor du kan bestille
+            kager, is, slik og kaffe online.
+          </p>
+        </div>
+      </section>
+
+      <section id="shop" class="shop-section">
+        <h2>Vores udvalg</h2>
+
+        <div class="filter-buttons">
+          <button class="filter-btn" data-category="all">Alle</button>
+          <button class="filter-btn" data-category="cakes">Cakes</button>
+          <button class="filter-btn" data-category="icecream">Ice Cream</button>
+          <button class="filter-btn" data-category="candy">Candy</button>
+          <button class="filter-btn" data-category="coffee">Coffee</button>
+        </div>
+
+        <div id="productContainer" class="product-container"></div>
+      </section>
+
+      <section id="cart" class="cart-section">
+        <h2>Din kurv</h2>
+        <div id="cartContainer" class="cart-container">
+          <p>Din kurv er tom.</p>
+        </div>
+        <p id="totalPrice" class="total-price">Total: 0 kr.</p>
+        <button id="orderBtn" class="order-btn">Gennemfør bestilling</button>
+        <div id="receipt" class="receipt"></div>
+      </section>
+    </main>
+
+    <script src="cafebelga.js"></script>
+  </body>
+</html>
